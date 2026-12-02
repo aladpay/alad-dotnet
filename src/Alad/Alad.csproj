@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFrameworks>net8.0;net10.0</TargetFrameworks>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <RootNamespace>Alad</RootNamespace>
+    <PackageId>Alad</PackageId>
+    <Version>0.1.0</Version>
+    <Authors>Alad</Authors>
+    <Description>Official .NET client for the Alad payments API: hosted checkout and payment verification for Ethiopian banks and wallets.</Description>
+    <PackageTags>alad;payments;ethiopia;checkout;telebirr;cbe</PackageTags>
+    <PackageProjectUrl>https://alad.et</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/aladpay/alad-dotnet</RepositoryUrl>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <CheckEolTargetFramework>false</CheckEolTargetFramework>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Include="../../README.md" Pack="true" PackagePath="/" />
+  </ItemGroup>
+</Project>

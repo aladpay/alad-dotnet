@@ -1,0 +1,19 @@
+name: CI
+on:
+  push: { branches: [main] }
+  pull_request:
+  workflow_dispatch:
+permissions: { contents: read }
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-dotnet@v5
+        with: { dotnet-version: "10.0.x" }
+      - run: dotnet restore Alad.sln
+      - run: dotnet format Alad.sln --verify-no-changes --no-restore
+      - run: dotnet build Alad.sln -c Release --no-restore
+      - run: dotnet test Alad.sln -c Release --no-build
+      - run: dotnet pack src/Alad/Alad.csproj -c Release --no-build -o dist
